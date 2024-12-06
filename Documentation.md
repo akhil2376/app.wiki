@@ -18,7 +18,7 @@ Steps to Set Up and Run the Application
    ```bash
    git clone https://github.com/akhil2376/app.git
 
-<div style="text-align: center;"><img width="800" alt="Screenshot 2024-12-02 at 4 13 35 AM" src="https://raw.githubusercontent.com/akhil2376/p2/refs/heads/main/Screenshot%202024-12-06%20215609.png?token=GHSAT0AAAAAAC2YZOMQIA37NS732M5XIDNCZ2TFXPQ"></div>
+<div style="text-align: center;"><img width="800" alt="Screenshot 2024-12-02 at 4 13 35 AM" src="https://github.com/akhil2376/p2/blob/main/Screenshot%202024-12-06%20215609.png?raw=true"></div>
 
 #### Screenshot 1.1 (Screenshot of files uploaded to github)
 <img width="800" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/akhil2376/p2/blob/main/Screenshot%202024-12-06%20222339.png?raw=true">
