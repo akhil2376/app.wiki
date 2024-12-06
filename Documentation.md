@@ -34,7 +34,9 @@ Steps to Set Up and Run the Application
 <img width="800" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/akhil2376/p2/blob/main/Screenshot%202024-12-06%20220450.png?raw=true">
 
 #### Screenshot 1.4 (Running the application)
+
 Simply hit the run button, allow android studio to build and deploy the application to your android device
+
 <img width="800" src="https://github.com/akhil2376/p2/blob/main/Screenshot%202024-12-06%20221850.png?raw=true">
 
 ---
