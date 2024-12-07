@@ -196,3 +196,8 @@ The app integrates Android, YOLOv8, and TensorFlow Lite models to enable real-ti
 The object detection model effectively identifies sidewalk-related features, such as cracks and imperfections, in the camera feed, delivering accurate and consistent results in real-time. Initially, the model generated multiple bounding boxes for the same feature, leading to overlaps. However, we implemented Non-Maximum Suppression (NMS) to refine the detection process and reduce redundant boxes, significantly improving the accuracy of feature localization. However, the regression model, designed to assess the severity of detected issues, does not provide accurate predictions within the app. We suspect the issue is related to the conversion to TensorFlow Lite (.tflite) format, potentially due to mismatched input shapes or issues with model parameters. Notably, both models perform well on Google Colab, with the regression model providing reliable severity scores in its original format. Due to time constraints, we prioritized building the app and addressing object detection, which remains a reliable and effective feature. While the regression model's functionality is limited in this version, the detection model provides accurate feedback, making the app a useful tool for real-time sidewalk and crack detection.
 
 ---
+
+## Youtube Video
+[![IMAGE ALT TEXT HERE](https://github.com/akhil2376/p2/blob/main/Screenshot%202024-12-06%20221850.png?raw=true)](https://youtu.be/rn4UtJ_p6Ro)
+
+https://youtu.be/rn4UtJ_p6Ro
